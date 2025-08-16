@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi Patil - Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --dark-background: #1a1a2e;
+            --light-background: #f4f4f4;
+            --card-background: #ffffff;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-background);
+            color: var(--text-color);
+        }
+
+        .navbar {
+            background-color: var(--dark-background);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .profile-img {
+            max-width: 250px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+
+        /* Fixed height cards */
+        .fixed-height-card {
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: var(--card-background);
+        }
+
+        .fixed-height-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .fixed-height-card .card-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        .skill-badge {
+            margin: 5px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .footer {
+            background-color: var(--dark-background);
+            color: white;
+            padding: 20px 0;
+        }
+
+        /* Slight improvements to existing styles */
+        #skills .badge {
+            margin: 5px;
+            background-color: rgba(52, 152, 219, 0.1);
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .fixed-height-card {
+                height: auto;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Vaishnavi Patil</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   <!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <img src="profile.jpg" alt="Vaishnavi Patil" class="profile-img mb-4">
+        <h1 class="display-4">Vaishnavi Patil</h1>
+        <p class="lead">Software Engineering Graduate | Java Developer | Web Technologies Enthusiast</p>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="row">
+                <div class="col-md-8 offset-md-2">
+                    <p class="text-center">
+                        A motivated and skilled software engineering graduate seeking an entry-level position to leverage my technical expertise in Java, Spring Boot, and web technologies. Eager to contribute to innovative software solutions and grow professionally in a dynamic technology environment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="bg-light py-5">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card fixed-height-card">
+                        <div class="card-body">
+                            <div>
+                                <h5 class="card-title text-primary">
+                                    <i class="fas fa-graduation-cap me-2"></i>Bachelor of Engineering
+                                </h5>
+                                <p class="card-text">Electronics and Telecommunication</p>
+                                <p class="card-text">Sinhgad Institute of Technology</p>
+                                <p class="card-text">CGPA: 7/10</p>
+                            </div>
+                            <div class="mt-auto">
+                                <p class="card-text text-muted mb-0">
+                                    <small>Graduated in 2022</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card fixed-height-card">
+                        <div class="card-body">
+                            <div>
+                                <h5 class="card-title text-primary">
+                                    <i class="fas fa-school me-2"></i>12th Grade
+                                </h5>
+                                <p class="card-text">Nutan College, Dondaicha</p>
+                                <p class="card-text">Board: HSC</p>
+                                <p class="card-text">Percentage: 79%</p>
+                            </div>
+                            <div class="mt-auto">
+                                <p class="card-text text-muted mb-0">
+                                    <small>Completed in 2022</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card fixed-height-card">
+                        <div class="card-body">
+                            <div>
+                                <h5 class="card-title text-primary">
+                                    <i class="fas fa-school me-2"></i>10th Grade
+                                </h5>
+                                <p class="card-text">Nutan High School, Dondaicha</p>
+                                <p class="card-text">Board: SSC</p>
+                                <p class="card-text">Percentage: 88.20%</p>
+                            </div>
+                            <div class="mt-auto">
+                                <p class="card-text text-muted mb-0">
+                                    <small>Completed in 2020</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <span class="badge skill-badge">Java</span>
+                    <span class="badge skill-badge">Spring Boot</span>
+                    <span class="badge skill-badge">HTML5</span>
+                    <span class="badge skill-badge">CSS3</span>
+                    <span class="badge skill-badge">MySQL</span>
+                    <span class="badge skill-badge">MongoDB</span>
+                    <span class="badge skill-badge">Visual Studio Code</span>
+                    <span class="badge skill-badge">Postman</span>
+                    <span class="badge skill-badge">IntelliJ IDEA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-light py-5">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card fixed-height-card">
+                        <div class="card-body">
+                            <div>
+                                <h5 class="card-title text-primary">
+                                    <i class="fas fa-code me-2"></i>Spring Boot REST API
+                                </h5>
+                                <p class="card-text">
+                                    • Developed comprehensive REST API for bank account management<br>
+                                    • Implemented secure CRUD operations<br>
+                                    • Role-based access control<br>
+                                    • MySQL with Hibernate ORM<br>
+                                    • Spring Security authentication
+                                </p>
+                            </div>
+                            <div class="mt-auto">
+                                <p class="card-text text-muted mb-0">
+                                    <small>Jan 2022 - Mar 2022</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card fixed-height-card">
+                        <div class="card-body">
+                            <div>
+                                <h5 class="card-title text-primary">
+                                    <i class="fas fa-laptop-code me-2"></i>Personal Portfolio Website
+                                </h5>
+                                <p class="card-text">
+                                    • Responsive personal portfolio design<br>
+                                    • HTML5, CSS3, and Bootstrap<br>
+                                    • Modern design principles<br>
+                                    • Mobile-first approach<br>
+                                    • Deployed on GitHub Pages
+                                </p>
+                            </div>
+                            <div class="mt-auto">
+                                <p class="card-text text-muted mb-0">
+                                    <small>Jun 2021 - Jul 2021</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row">
+                <div class="col-md-8 offset-md-2">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Get in Touch</h5>
+                            <p><i class="fas fa-phone me-2"></i> 9579301328</p>
+                            <p><i class="fas fa-envelope me-2"></i> vaishnavitilottam143@gmail.com</p>
+                            <p><i class="fas fa-map-marker-alt me-2"></i> Dondaicha, Dist. Dhule</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <div class="container">
+            <p>&copy; 2024 Vaishnavi Patil. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#" class="text-white mx-2"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
